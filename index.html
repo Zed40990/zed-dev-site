@@ -128,7 +128,7 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
 #intro .steps5 div.on{color:var(--ink)}
 #skip{position:absolute;right:16px;bottom:14px;min-height:40px;padding:0 16px;font-size:14px}
 #intro .bub{transform-box:fill-box;transform-origin:50% 100%;opacity:0}
-@media(max-width:640px){#intro .steps5{bottom:74px;width:calc(100% - 32px)}#intro #scene{bottom:auto;top:24svh;height:56svh}}
+@media(max-width:640px){#intro .steps5{bottom:74px;width:calc(100% - 32px)}#intro #scene{bottom:auto;top:20svh;height:58svh}}
 </style>
 <section id="intro" aria-label="Comment je travaille, en images">
  <div class="stage">
@@ -603,7 +603,7 @@ const intro=(()=>{
   const conf=[...Array(30)].map((_,i)=>{const r=document.createElementNS(NS,'rect');r.setAttribute('width',7);r.setAttribute('height',13);r.setAttribute('rx',2);
     r.setAttribute('fill',['#4d6bff','#00e6f6','#ff8a5c','#3ddc84','#f2b33d'][i%5]);el('confetti').appendChild(r);
     const a=-Math.PI/2+(Math.random()-.5)*2.2;return{r,vx:Math.cos(a)*(160+Math.random()*180),vy:Math.sin(a)*(220+Math.random()*200),rot:Math.random()*720}});
-  const fit=()=>el('scene').setAttribute('viewBox',innerWidth<640?'230 120 760 560':'0 0 1200 700');fit();addEventListener('resize',fit);
+  let narrow=innerWidth<640;const fit=()=>{narrow=innerWidth<640;el('scene').setAttribute('preserveAspectRatio',narrow?'xMidYMid meet':'xMidYMax meet');if(!narrow)el('scene').setAttribute('viewBox','0 0 1200 700')};fit();addEventListener('resize',fit);
   const S=[['Échanger','Tout commence par une discussion.'],['Coder','Je transforme ton idée en code.'],['Tester','Je teste tout, sur de vrais téléphones.'],['Partager','Tu l\'essaies et tu donnes ton avis.'],['Livrer','Je te remets ton projet, prêt à être lancé.']];
   el('steps5').innerHTML=S.map(s=>`<div><i><b></b></i><span>${s[0]}</span></div>`).join('');
   const stepEls=[...el('steps5').children];
@@ -616,6 +616,7 @@ const intro=(()=>{
   const update=(vh,t)=>{
     const r=sec.getBoundingClientRect(),span=sec.offsetHeight-vh;if(r.bottom<0||r.top>vh)return;
     const target=cl(-r.top/span);ps=ps===null||still?target:ps+(target-ps)*.14;const p=ps;
+    if(narrow){const right=ease(seg(p,.40,.45))*(1-ease(seg(p,.82,.86)));el('scene').setAttribute('viewBox',`${170+110*right} 110 900 580`)}
     el('open').style.opacity=1-seg(p,0,.05);el('open').style.transform=`translateY(${-40*seg(p,0,.05)}px)`;
     const k=[.05,.24,.43,.62,.81,1];let si=-1;for(let i=0;i<5;i++)if(p>=k[i])si=i;
     setCap(p>.97?-1:si);
