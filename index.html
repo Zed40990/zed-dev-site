@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dorian Lottin · zed-dev</title>
 <meta name="claude:search" content="Site personnel d'un développeur indépendant qui présente son activité et donne accès à ses applications mobiles en ligne. Page d'accueil sombre et moderne avec maquettes de téléphones, défilement horizontal des projets et animations au scroll. Portfolio, vitrine de développeur, site de présentation.">
-<meta name="description" content="Dorian Lottin, développeur indépendant : applications mobiles, sites web et jeux. Découvrez VOX et Cyber Breach.">
+<meta name="description" content="Dorian Lottin, développeur indépendant : applications mobiles, sites web et jeux. Découvrez VOX, Cyber Breach et FFL Game.">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/png/icone-sombre-32.png">
 <link rel="apple-touch-icon" href="brand/png/icone-sombre-180.png">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0c0d10;--bg2:#14161b;--ink:#f2f1ee;--mute:#9a9ca6;--line:#262932;--acc:#4d6bff;--acc2:#00e6f6;--on:#fff;--vox:#b9a4ff;--cyb:#00e6f6;--hot:#ff6b4a}
+:root{color-scheme:dark;--bg:#0c0d10;--bg2:#14161b;--ink:#f2f1ee;--mute:#9a9ca6;--line:#262932;--acc:#4d6bff;--acc2:#00e6f6;--on:#fff;--vox:#b9a4ff;--cyb:#00e6f6;--ffl:#8fe060;--hot:#ff6b4a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -297,6 +297,8 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
 .c-vox{--c:var(--vox);background:radial-gradient(90% 70% at 100% 0,#b9a4ff40,transparent 60%),radial-gradient(70% 60% at 0 100%,#ffbea022,transparent 60%),#121117;color:#ecebf2}
 .c-cyb{--c:var(--cyb);background:radial-gradient(90% 70% at 100% 0,#00e6f633,transparent 60%),#060b10;color:#e4fbff}
 .c-cyb .ic{background:#00e6f6;display:grid;place-items:center;color:#04070b;font:700 30px "Space Grotesk"}
+.c-ffl{--c:var(--ffl);background:radial-gradient(90% 70% at 100% 0,#8fe06038,transparent 60%),radial-gradient(70% 60% at 0 100%,#ff9f4322,transparent 60%),#0d120b;color:#eef8e8}
+.c-ffl .ic{background:#8fe060;display:grid;place-items:center;font-size:34px}
 .c-next{background:var(--bg2);color:var(--ink);border:1px dashed var(--line);justify-content:center;align-items:flex-start}
 .c-next h3{color:var(--mute)}
 .count{position:absolute;bottom:28px;right:clamp(16px,6vw,80px);font:500 14px "Space Grotesk";color:var(--mute);display:flex;gap:10px;align-items:center}
@@ -323,13 +325,20 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
         <ul><li>Ta ville devient le plateau de jeu</li><li>Capture des secteurs en te déplaçant</li><li>Défends ton territoire face aux autres joueurs</li></ul>
         <div class="links"><a class="btn fill" href="https://play.google.com/store/search?q=Cyber%20Breach&c=apps">Google Play</a><a class="btn" href="https://zed40990.github.io/privacy.html">Confidentialité</a></div>
       </article>
+      <article class="card c-ffl">
+        <div class="top"><span class="ic" aria-hidden="true">🥕</span><span class="tag">Navigateur · Multijoueur</span></div>
+        <h3>FFL Game</h3>
+        <div class="sub">Le jeu du préparateur de commandes fruits et légumes.</div>
+        <ul><li>Prélève les bons produits dans les bonnes quantités</li><li>Fais le plus de colis possible en 5 minutes</li><li>Affronte tes collègues en temps réel, sur téléphone</li></ul>
+        <div class="links"><a class="btn fill" href="https://ffl.zed-dev.net/">Jouer →</a></div>
+      </article>
       <article class="card c-next">
         <h3>La suite arrive.</h3>
         <p style="color:var(--mute);max-width:380px;margin:14px 0 24px">De nouveaux projets sont en préparation : applications, sites et mini-jeux.</p>
         <a class="btn" href="#contact">Un projet en tête ? Parlons-en</a>
       </article>
     </div>
-    <div class="count"><span id="cn">1 / 3</span><span class="pb"><i id="pbi"></i></span></div>
+    <div class="count"><span id="cn">1 / 4</span><span class="pb"><i id="pbi"></i></span></div>
   </div></div>
 </section>
 
