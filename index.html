@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dorian Lottin · zed-dev</title>
 <meta name="claude:search" content="Site personnel d'un développeur indépendant qui présente son activité et donne accès à ses applications mobiles en ligne. Page d'accueil sombre et moderne avec maquettes de téléphones, défilement horizontal des projets et animations au scroll. Portfolio, vitrine de développeur, site de présentation.">
-<meta name="description" content="Dorian Lottin, développeur indépendant : applications mobiles, sites web et jeux. Découvrez VOX, Cyber Breach et FFL Game.">
+<meta name="description" content="Dorian Lottin, développeur indépendant : applications mobiles, sites web et jeux. Découvrez VOX, Bastronche, Cyber Breach et FFL Game.">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/png/icone-sombre-32.png">
 <link rel="apple-touch-icon" href="brand/png/icone-sombre-180.png">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0c0d10;--bg2:#14161b;--ink:#f2f1ee;--mute:#9a9ca6;--line:#262932;--acc:#4d6bff;--acc2:#00e6f6;--on:#fff;--vox:#b9a4ff;--cyb:#00e6f6;--ffl:#8fe060;--hot:#ff6b4a}
+:root{color-scheme:dark;--bg:#0c0d10;--bg2:#14161b;--ink:#f2f1ee;--mute:#9a9ca6;--line:#262932;--acc:#4d6bff;--acc2:#00e6f6;--on:#fff;--vox:#b9a4ff;--cyb:#00e6f6;--ffl:#8fe060;--bas:#ffd21c;--hot:#ff6b4a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -304,6 +304,7 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
 .c-cyb .ic{background:#00e6f6;display:grid;place-items:center;color:#04070b;font:700 30px "Space Grotesk"}
 .c-ffl{--c:var(--ffl);background:radial-gradient(90% 70% at 100% 0,#8fe06038,transparent 60%),radial-gradient(70% 60% at 0 100%,#ff9f4322,transparent 60%),#0d120b;color:#eef8e8}
 .c-ffl .ic{background:#8fe060;display:grid;place-items:center;font-size:34px}
+.c-bas{--c:var(--bas);background:radial-gradient(90% 70% at 100% 0,#ffd21c33,transparent 60%),radial-gradient(70% 60% at 0 100%,#e5272d2e,transparent 60%),#14101c;color:#fff8e0}
 .c-next{background:var(--bg2);color:var(--ink);border:1px dashed var(--line);justify-content:center;align-items:flex-start}
 .c-next h3{color:var(--mute)}
 .count{position:absolute;bottom:28px;right:clamp(16px,6vw,80px);font:500 14px "Space Grotesk";color:var(--mute);display:flex;gap:10px;align-items:center}
@@ -322,6 +323,13 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
         <div class="sub">Le réseau social 100 % vocal.</div>
         <ul><li>Groupes et messages privés en vocal</li><li>Stories audio visibles 24 heures</li><li>Une question chaque soir pour lancer la discussion</li><li>Transcription automatique des vocaux</li></ul>
         <div class="links"><a class="btn fill" href="https://apps.apple.com/app/id6847215430">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.vox.socialaudio">Google Play</a><a class="btn" href="https://vox.zed-dev.net/">Infos</a></div>
+      </article>
+      <article class="card c-bas">
+        <div class="top"><img src="bastronche.png" alt="Icône de Bastronche"><span class="tag">Navigateur · Multijoueur</span></div>
+        <h3>Bastronche</h3>
+        <div class="sub">Le jeu de baston entre potes.</div>
+        <ul><li>Dessine ton perso ou mets ta propre tronche</li><li>Forme ton équipe, de 2 contre 2 à 10 contre 10</li><li>Attaque chaque jour et regarde le combat en direct</li><li>Gratuit et sans pub</li></ul>
+        <div class="links"><a class="btn fill" href="https://bastronche.vercel.app/">Jouer →</a></div>
       </article>
       <article class="card c-cyb">
         <div class="top"><span class="ic">⬡</span><span class="tag">Android</span></div>
@@ -343,7 +351,7 @@ nav ul a:hover{color:var(--ink);background:var(--bg2)}
         <a class="btn" href="#contact">Un projet en tête ? Parlons-en</a>
       </article>
     </div>
-    <div class="count"><span id="cn">1 / 4</span><span class="pb"><i id="pbi"></i></span></div>
+    <div class="count"><span id="cn">1 / 5</span><span class="pb"><i id="pbi"></i></span></div>
   </div></div>
 </section>
 
